@@ -1,0 +1,68 @@
+{
+  "negocio": "San Blas on Sailboats",
+  "sitio_web": "sanblasonsailboats.com",
+  "destino": "Archipiélago de San Blas (Guna Yala), Panamá, mar Caribe",
+  "barco": {
+    "nombre": "Lady Lou",
+    "tipo": "velero privado",
+    "eslora_pies": 43,
+    "huespedes_maximo": 4,
+    "privacidad": "el barco es solo para tu grupo, nunca se comparte con desconocidos",
+    "camarotes": [
+      "1 camarote privado amplio con baño en suite",
+      "1 camarote doble con baño compartido"
+    ],
+    "comodidades": [
+      "ventiladores en todos los camarotes",
+      "sala interior y zonas de descanso al aire libre",
+      "puertos USB de carga",
+      "wifi a bordo",
+      "agua potable filtrada todo el tiempo",
+      "capitán profesional y tripulación"
+    ]
+  },
+  "incluye": [
+    "navegación diaria entre islas y fondeaderos remotos",
+    "traslados en bote auxiliar a playas e islas",
+    "equipo de snorkel",
+    "kayak y paddle board",
+    "tres comidas caseras por día",
+    "pescado fresco y opciones vegetarianas y veganas",
+    "jugos naturales de fruta",
+    "visitas a playas y exploración de islas",
+    "experiencia de bajo impacto ambiental"
+  ],
+  "no_incluye": [
+    "traslado entre Ciudad de Panamá y el velero",
+    "tasa de entrada a Guna Yala",
+    "bebidas alcohólicas"
+  ],
+  "tarifas_por_noche_usd": {
+    "2 huéspedes": 600,
+    "3 huéspedes": 800,
+    "4 huéspedes": 900
+  },
+  "nota_tarifas": "Las tarifas pueden variar según temporada, duración del viaje y disponibilidad. Se cobra en USD.",
+  "actividades": [
+    "navegación",
+    "snorkel en arrecifes de coral",
+    "conexión con la cultura Guna",
+    "exploración de islas",
+    "kayak",
+    "tiempo de playa",
+    "mañanas tranquilas a bordo"
+  ],
+  "preguntas_frecuentes": {
+    "niños": "Son bienvenidos: aguas calmas, snorkel, playa e islas para explorar en familia.",
+    "ducha": "La ducha principal está al aire libre, como es habitual en los veleros de San Blas; también hay una ducha interior. Se pide usar el agua dulce con responsabilidad.",
+    "lluvia": "La lluvia es parte del Caribe y suele pasar rápido. Las actividades siguen según lo previsto y no hay reembolsos por clima."
+  },
+  "contacto": "WhatsApp, con el enlace del sitio web o de la bio de Instagram",
+  "valores_de_marca": [
+    "autenticidad",
+    "privacidad",
+    "sostenibilidad",
+    "respeto por la comunidad Guna",
+    "calma, lejos del turismo masivo"
+  ]
+}

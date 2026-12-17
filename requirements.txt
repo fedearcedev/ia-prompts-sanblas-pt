@@ -1,0 +1,6 @@
+google-genai
+gtts
+pandas
+jupyter
+# opcional, si se usa OpenAI en lugar de Gemini:
+# openai
