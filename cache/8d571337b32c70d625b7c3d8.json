@@ -1,0 +1,9 @@
+{
+  "texto": "Aqui tens uma proposta de post para o Instagram, com um tom acolhedor, inspirador e focado em tranquilizar os pais:\n\n---\n\n**[FOTO/VÍDEO SUGESTÃO: Um carrossel começando com uma foto linda de uma família sorrindo na proa do veleiro, seguida por crianças nadando em águas cristalinas e brincando na areia branca].**\n\n---\n\nViajar de veleiro com crianças? Não só é possível, como é a MELHOR viagem que vocês farão em família! ⛵💙\n\nMuitos pais nos perguntam se San Blas é um destino adequado para os pequenos. A nossa resposta é sempre a mesma: San Blas é o playground perfeito da natureza! 🌴✨\n\nAqui, trocamos as telas dos tablets por:\n🐠 Nadar em águas calmas e mornas que parecem uma piscina gigante.\n🏝️ Ilhas desertas inteiras para correr, procurar conchas e construir castelos de areia.\n🐬 Encontros mágicos com estrelas-do-mar e golfinhos.\n🥥 Aprender sobre uma nova cultura com o povo indígena Guna Yala.\n\nE para os pais? Zero estresse! Nossos veleiros oferecem todo o conforto e segurança. Nós cuidamos da navegação, do roteiro e preparamos refeições deliciosas a bordo, adaptadas para toda a família. Tudo no ritmo de vocês.\n\nDesconectem-se da rotina e reconectem-se uns com os outros. As melhores memórias da infância dos seus filhos começam aqui. 🌊👨‍👩‍👧‍👦\n\nProntos para essa aventura em família? \n📩 Envie-nos uma mensagem direta (DM) ou acesse o link na nossa bio para reservar a sua data!\n\n---\n#SanBlasOnSailboats #SanBlas #Panama #ViagemEmFamilia #ViajarComCriancas #FeriasEmFamilia #MaternidadeReal #TurismoPanama #Velejar #ViagemDeVeleiro #VidaABordo #Natureza #DestinosIncriveis",
+  "uso": {
+    "tokens_entrada": 25,
+    "tokens_salida": 1339,
+    "modelo": "gemini-3.8-flash"
+  },
+  "etapa": "experimento-basico"
+}

@@ -1,0 +1,9 @@
+{
+  "texto": "{\n  \"evaluaciones\": [\n    {\n      \"id\": 0,\n      \"variante_portugues\": 5,\n      \"fidelidad_ficha\": 5,\n      \"tono_marca\": 5,\n      \"problemas\": []\n    },\n    {\n      \"id\": 1,\n      \"variante_portugues\": 5,\n      \"fidelidad_ficha\": 5,\n      \"tono_marca\": 5,\n      \"problemas\": []\n    },\n    {\n      \"id\": 2,\n      \"variante_portugues\": 5,\n      \"fidelidad_ficha\": 5,\n      \"tono_marca\": 5,\n      \"problemas\": []\n    },\n    {\n      \"id\": 3,\n      \"variante_portugues\": 5,\n      \"fidelidad_ficha\": 5,\n      \"tono_marca\": 5,\n      \"problemas\": []\n    },\n    {\n      \"id\": 4,\n      \"variante_portugues\": 4,\n      \"fidelidad_ficha\": 5,\n      \"tono_marca\": 5,\n      \"problemas\": [\n        \"Uso do substantivo feminino 'ducha' em vez da forma padrão e natural no português europeu, 'duche' (masculino).\"\n      ]\n    },\n    {\n      \"id\": 5,\n      \"variante_portugues\": 5,\n      \"fidelidad_ficha\": 5,\n      \"tono_marca\": 5,\n      \"problemas\": []\n    }\n  ]\n}",
+  "uso": {
+    "tokens_entrada": 3702,
+    "tokens_salida": 2063,
+    "modelo": "gemini-3.8-flash"
+  },
+  "etapa": "evaluador-pipeline"
+}

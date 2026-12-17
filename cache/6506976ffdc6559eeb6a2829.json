@@ -1,0 +1,9 @@
+{
+  "texto": "{\n  \"texto\": \"A bordo do Lady Lou, gostamos da clareza para que possa apenas relaxar. A sua estadia inclui a navegação diária entre ilhas e fundeadouros remotos, três refeições caseiras por dia — com peixe fresco e opções vegetarianas ou veganas —, sumos naturais, caiaque, paddle board e equipamento de snorkel.\\n\\nNão estão incluídos o transporte entre a Cidade do Panamá e o veleiro, a taxa de entrada em Guna Yala e as bebidas alcoólicas.\\n\\nPara organizar a sua experiência ao ritmo do mar, envie-nos uma mensagem pelo WhatsApp através do link na bio.\",\n  \"hashtags\": [\n    \"#SanBlas\",\n    \"#VeleiroPrivado\",\n    \"#GunaYala\",\n    \"#Panama\",\n    \"#NavegacaoSustentavel\"\n  ],\n  \"dato_de_la_ficha\": \"Incluye tres comidas caseras por día, snorkel, kayak, paddle board y navegación diaria; no incluye traslado desde Ciudad de Panamá, tasa de entrada a Guna Yala ni bebidas alcohólicas.\"\n}",
+  "uso": {
+    "tokens_entrada": 1296,
+    "tokens_salida": 1919,
+    "modelo": "gemini-3.8-flash"
+  },
+  "etapa": "experimento-optimizado"
+}

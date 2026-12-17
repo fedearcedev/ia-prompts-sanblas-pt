@@ -1,0 +1,9 @@
+{
+  "texto": "{\n \"texto\": \"Mergulhar nas águas mornas de San Blas é descobrir um mundo sereno sob a superfície. A partir do Lady Lou, o acesso aos recifes de coral é simples: basta colocar a máscara e deixar-se levar pelo ritmo do mar das Caraíbas. O equipamento de snorkel está incluído na estadia, permitindo-lhe explorar a vida marinha com calma e no seu próprio ritmo. Como o veleiro recebe no máximo 4 pessoas, partilha estes momentos apenas com quem escolheu.\\n\\nEnvie-nos uma mensagem por WhatsApp através do link na bio para saber mais.\",\n \"hashtags\": [\n  \"#SanBlas\",\n  \"#Snorkel\",\n  \"#Caraíbas\",\n  \"#GunaYala\",\n  \"#VeleiroPrivado\"\n ],\n \"dato_de_la_ficha\": \"Equipo de snorkel incluido a bordo y capacidad máxima de 4 huéspedes en velero privado\"\n}",
+  "uso": {
+    "tokens_entrada": 1296,
+    "tokens_salida": 2410,
+    "modelo": "gemini-3.8-flash"
+  },
+  "etapa": "experimento-optimizado"
+}

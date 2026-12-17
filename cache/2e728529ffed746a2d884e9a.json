@@ -1,0 +1,9 @@
+{
+  "texto": "{\n  \"texto\": \"As crianças são muito bem-vindas a bordo do Lady Lou: encontram águas calmas, praias e ilhas para explorar em família, com equipamento de snorkel e kayak sempre disponível. O nosso veleiro de 43 pés recebe no máximo 4 hóspedes e é sempre exclusivo para o vosso grupo, sem partilha com desconhecidos. Desfrutem da navegação diária entre ilhas e de três refeições caseiras por dia.\\n\\n👉 Envie uma mensagem pelo WhatsApp através do link na bio para planear os seus dias connosco.\",\n  \"hashtags\": [\n    \"#SanBlas\",\n    \"#GunaYala\",\n    \"#ViagemEmFamilia\",\n    \"#VeleiroPrivado\",\n    \"#Panama\"\n  ],\n  \"dato_de_la_ficha\": \"niños: Son bienvenidos: aguas calmas, snorkel, playa e islas para explorar en familia (Lady Lou, 43 pies, máximo 4 huéspedes, privado sin compartir con desconocidos)\"\n}",
+  "uso": {
+    "tokens_entrada": 1292,
+    "tokens_salida": 3092,
+    "modelo": "gemini-3.8-flash"
+  },
+  "etapa": "experimento-optimizado"
+}
