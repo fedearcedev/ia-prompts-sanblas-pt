@@ -172,12 +172,39 @@ Los prompts exactos usados y las imágenes obtenidas están en [`prompts/prompts
 
 ## Resultados
 
-El notebook mide dos cosas (sección 8), y las tablas completas de la ejecución quedan en [`salidas/resultados.md`](salidas/resultados.md):
+Ejecución con **Gemini (`gemini-3.8-flash`, plan gratuito)**: 14 llamadas, 19.664 tokens de entrada y 33.274 de salida, a un costo de **USD 0**. Las tablas completas están en el notebook (sección 8) y en [`salidas/resultados.md`](salidas/resultados.md).
 
-1. **Prompt básico vs. optimizado**, sobre 3 temas: largo, marcas de portugués de Brasil, números inventados, llamada a la acción y puntajes de la rúbrica (variante del portugués, fidelidad a la ficha y tono de marca).
-2. **Calidad del pipeline**, para 3 palabras clave: si cada artículo y cada publicación de Instagram cumplen los límites de largo, el título de hasta 60 caracteres, la meta descripción de 120 a 155 caracteres, la palabra clave al inicio, ningún número fuera de la ficha y los puntajes de la rúbrica.
+### 1. Prompt básico vs. prompt optimizado (promedio sobre 3 temas)
 
-**¿Se llega a la solución esperada?** Sí, si el prompt optimizado elimina los números inventados y las marcas de portugués de Brasil que aparecen con el prompt básico, y si las piezas del pipeline cumplen los límites SEO. En ese caso el resultado es un borrador listo para que una persona nativa lo revise, junto con su ilustración y su audio, con un costo de USD 0 en el plan gratuito.
+| Métrica | Prompt básico | Prompt optimizado |
+|---|---|---|
+| Palabras por publicación (pedido: 60 a 110) | 286 | 93 |
+| Publicaciones dentro del largo pedido | 0 de 3 | 3 de 3 |
+| Publicaciones con llamada a WhatsApp | 0 de 3 | 3 de 3 |
+| Marcas de portugués de Brasil detectadas | 2 | 0 |
+| Números que no están en la ficha (inventados) | 2 | 0 |
+| Rúbrica: variante del portugués (1 a 5) | 1,67 | 5,0 |
+| Rúbrica: fidelidad a la ficha (1 a 5) | 2,33 | 5,0 |
+| Rúbrica: tono de marca (1 a 5) | 1,67 | 5,0 |
+
+El prompt básico produjo textos casi 3 veces más largos de lo pedido, con sugerencias de producción ("Sugestão de Mídia") en lugar de una publicación lista, mezcla de portugués de Brasil y datos que no figuran en la ficha. El prompt optimizado cumplió todos los controles en los 3 temas.
+
+### 2. Pipeline encadenado (3 palabras clave)
+
+| Pieza | Palabras | Largo OK | Marcas PT-BR | Números inventados | CTA WhatsApp | Variante | Fidelidad | Tono |
+|---|---|---|---|---|---|---|---|---|
+| Artículo 1 · *Ilhas San Blas, Panamá num veleiro privado* | 515 | Sí | 0 | 0 | Sí | 5 | 5 | 5 |
+| Instagram 1 | 96 | Sí | 0 | 0 | Sí | 5 | 5 | 5 |
+| Artículo 2 · *Veleiro privado San Blas: uma viagem autêntica* | 504 | Sí | 0 | 0 | Sí | 5 | 5 | 5 |
+| Instagram 2 | 88 | Sí | 0 | 0 | Sí | 5 | 5 | 5 |
+| Artículo 3 · *Viagem a San Blas, Panamá: o que levar a bordo* | 509 | Sí | 0 | 0 | Sí | 4 | 5 | 5 |
+| Instagram 3 | 95 | Sí | 0 | 0 | Sí | 5 | 5 | 5 |
+
+Los 3 títulos tienen entre 42 y 46 caracteres (límite: 60) y los artículos usan expresiones propias de Portugal ("Se está a planear uma viagem", "mar das Caraíbas"). Los prompts de imagen que escribió el modelo describen escenas distintas para cada artículo y comparten la misma guía de estilo.
+
+**¿Se llega a la solución esperada?** Sí. El prompt optimizado eliminó por completo los números inventados y las marcas de portugués de Brasil que aparecían con el prompt básico, y las 6 piezas del pipeline cumplieron todos los controles automáticos, con puntajes de 4 a 5 en la rúbrica. El resultado es un borrador listo para que una persona nativa lo revise, junto con su ilustración y su audio, con un costo de USD 0 en el plan gratuito.
+
+**Limitaciones observadas:** el modelo gratuito tardó varios minutos por artículo y respondió "alta demanda" (error 503) en algunos momentos; el notebook lo resolvió reintentando de forma automática. El evaluador es otro modelo de lenguaje, por lo que sus puntajes orientan, pero no reemplazan, la revisión de una persona nativa.
 
 ---
 
