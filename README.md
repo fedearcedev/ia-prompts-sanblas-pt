@@ -108,7 +108,7 @@ La solución es una **cadena de prompts** en la que cada uno tiene una tarea aco
 ProyectoFinal_Prompts_SanBlas.ipynb   ← implementación completa
 datos/ficha_negocio.json              ← datos reales del negocio (fuente única de verdad)
 prompts/prompts_imagenes.md           ← prompts de imagen generados y usados en NightCafe
-imagenes/                             ← imágenes obtenidas (imagen_1.png, imagen_2.png, imagen_3.png)
+imagenes/                             ← imágenes obtenidas (imagen_1.jpg, imagen_2.jpg, imagen_3.jpg)
 salidas/pieza_N.md                    ← artículo, Instagram, WhatsApp y prompt de imagen de cada palabra clave
 salidas/resultados.md                 ← tablas de evaluación y uso de tokens
 audio/resposta_whatsapp_pt.mp3        ← extra texto-audio
@@ -120,7 +120,7 @@ cache/                                ← respuestas guardadas para reproducir s
 1. Abrir el notebook en Colab con el botón de arriba.
 2. Crear una clave gratuita en [Google AI Studio](https://aistudio.google.com/apikey) y guardarla en *Secrets* de Colab como `GEMINI_API_KEY`.
 3. Ejecutar todas las celdas (*Entorno de ejecución → Ejecutar todas*).
-4. Copiar cada prompt de la sección 6 en [NightCafe](https://creator.nightcafe.studio/), en formato 16:9 y con el prompt negativo, y guardar las imágenes en `imagenes/`.
+4. Copiar cada prompt de la sección 6 en [NightCafe](https://creator.nightcafe.studio/), con el prompt negativo y guardar las imágenes en `imagenes/` (`imagen_1.jpg`, `imagen_2.jpg` e `imagen_3.jpg`; también sirve `.png`).
 
 Sin clave, el notebook usa las respuestas de `cache/` y muestra los mismos resultados.
 
@@ -164,9 +164,11 @@ Prompt negativo: `photorealistic, photo, text, letters, logo, watermark, identif
 
 Los prompts exactos usados y las imágenes obtenidas están en [`prompts/prompts_imagenes.md`](prompts/prompts_imagenes.md) y en la sección 6 del notebook.
 
-| Imagen 1 | Imagen 2 | Imagen 3 |
+| Imagen 1 · *Ilhas San Blas, Panamá num veleiro privado* | Imagen 2 · *Veleiro privado San Blas* | Imagen 3 · *Viagem a San Blas: o que levar* |
 |---|---|---|
-| ![Imagen 1](imagenes/imagen_1.png) | ![Imagen 2](imagenes/imagen_2.png) | ![Imagen 3](imagenes/imagen_3.png) |
+| ![Imagen 1](imagenes/imagen_1.jpg) | ![Imagen 2](imagenes/imagen_2.jpg) | ![Imagen 3](imagenes/imagen_3.jpg) |
+
+Las tres imágenes se generaron en NightCafe con los prompts de arriba. El plan gratuito las entregó en formato cuadrado (1024 × 1024) en lugar de 16:9; el estilo, la paleta y la composición con espacio libre para el título respetan la guía. Ninguna es fotorrealista ni muestra rostros, tal como se buscaba.
 
 ---
 
